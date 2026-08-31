@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.sublime-workspace
+
+# No real keys should ever be committed
+# Replace PASTE_YOUR_GROQ_KEY_HERE in sidebar.js with your own key locally

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "PageLens AI",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting", "sidePanel"],
+  "host_permissions": ["<all_urls>"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "action": {
+    "default_title": "Open AI Sidebar"
+  }
+}

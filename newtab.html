@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>PageLens AI</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0a0a2e 0%, #1a1a4e 50%, #0d1b3e 100%);
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .eye-logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+    animation: pulse 3s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { filter: drop-shadow(0 0 10px #00d4ff); }
+    50% { filter: drop-shadow(0 0 25px #00d4ff); }
+  }
+  h1 {
+    font-size: 2.5em;
+    color: #00d4ff;
+    margin-bottom: 5px;
+    letter-spacing: 3px;
+  }
+  .tagline {
+    color: #aaa;
+    margin-bottom: 35px;
+    font-size: 0.95em;
+    letter-spacing: 1px;
+  }
+  .search-box {
+    display: flex;
+    width: 550px;
+    margin-bottom: 40px;
+  }
+  .search-box input {
+    flex: 1;
+    padding: 14px 20px;
+    border: 2px solid #00d4ff;
+    border-radius: 30px 0 0 30px;
+    background: rgba(255,255,255,0.05);
+    color: white;
+    font-size: 16px;
+    outline: none;
+  }
+  .search-box input::placeholder { color: #888; }
+  .search-box button {
+    padding: 14px 22px;
+    background: #00d4ff;
+    border: none;
+    border-radius: 0 30px 30px 0;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  .quick-links {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 600px;
+  }
+  .quick-link {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(0,212,255,0.2);
+    border-radius: 12px;
+    padding: 12px 18px;
+    text-decoration: none;
+    color: #ccc;
+    font-size: 13px;
+    text-align: center;
+    min-width: 90px;
+    transition: all 0.2s;
+  }
+  .quick-link:hover {
+    background: rgba(0,212,255,0.15);
+    color: white;
+    border-color: #00d4ff;
+  }
+  .quick-link .icon { font-size: 22px; display: block; margin-bottom: 5px; }
+  .ai-tip {
+    background: rgba(0,212,255,0.08);
+    border: 1px solid rgba(0,212,255,0.3);
+    border-radius: 12px;
+    padding: 15px 25px;
+    max-width: 550px;
+    text-align: center;
+    font-size: 13px;
+    color: #aaa;
+    line-height: 1.6;
+  }
+  .ai-tip span { color: #00d4ff; font-weight: bold; }
+  .time {
+    font-size: 3em;
+    font-weight: 200;
+    color: white;
+    margin-bottom: 5px;
+    letter-spacing: 4px;
+  }
+  .date {
+    color: #888;
+    margin-bottom: 30px;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+  <svg class="eye-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="50" cy="50" r="50" fill="#0a0a2e"/>
+    <ellipse cx="50" cy="50" rx="40" ry="22" fill="none" stroke="#00d4ff" stroke-width="3"/>
+    <circle cx="50" cy="50" r="16" fill="#00d4ff"/>
+    <circle cx="50" cy="50" r="9" fill="#0a0a2e"/>
+    <circle cx="54" cy="46" r="3" fill="white"/>
+  </svg>
+
+  <div class="time" id="time"></div>
+  <div class="date" id="date"></div>
+
+  <h1>PAGELENS AI</h1>
+  <p class="tagline">👁️ See the web with intelligence</p>
+
+  <div class="search-box">
+    <input type="text" id="search" placeholder="Search or enter URL..." autofocus/>
+    <button id="searchBtn">🔍</button>
+  </div>
+
+  <div class="quick-links">
+    <a href="https://gmail.com" class="quick-link"><span class="icon">📧</span>Gmail</a>
+    <a href="https://youtube.com" class="quick-link"><span class="icon">▶️</span>YouTube</a>
+    <a href="https://translate.google.com" class="quick-link"><span class="icon">🌐</span>Translate</a>
+    <a href="https://maps.google.com" class="quick-link"><span class="icon">🗺️</span>Maps</a>
+    <a href="https://github.com" class="quick-link"><span class="icon">💻</span>GitHub</a>
+    <a href="https://wikipedia.org" class="quick-link"><span class="icon">📚</span>Wikipedia</a>
+  </div>
+
+  <div class="ai-tip">
+    <span>👁️ PageLens Tip:</span> Open any webpage and click the
+    AI sidebar to instantly summarize or explain any content using
+    GPT-OSS 120B AI!
+  </div>
+
+  <script src="newtab.js"></script>
+</body>
+</html>
